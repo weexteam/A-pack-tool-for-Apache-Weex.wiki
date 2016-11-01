@@ -40,3 +40,4 @@ cd one&npm install
 之后等待编译成功 生成的ipa包位于  ios/playground/build/Build/Products/
 
 
+![](https://raw.githubusercontent.com/exolution/WeexOne/master/images/1.png)
