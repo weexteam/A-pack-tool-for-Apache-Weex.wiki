@@ -2,7 +2,7 @@
 本文将使用Weexpack 打包出一个Weex One App，您可以了解到weexpack的具体用法
 
 # 准备工作
-  请参照Readme中所说的环境配置和准备工作。如andorid sdk 、xcode、cocoapod
+  请参照[如何使用Weexpack](https://github.com/weexteam/weex-pack/wiki/%E5%A6%82%E4%BD%95%E7%94%A8weexpack%E5%88%9B%E5%BB%BAweex%E9%A1%B9%E7%9B%AE%E5%B9%B6%E6%9E%84%E5%BB%BAapp)中所说的环境配置和准备工作。如andorid sdk 、xcode、cocoapod
   
 # 创建工程
 ```
