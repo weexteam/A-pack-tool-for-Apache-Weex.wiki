@@ -6,7 +6,7 @@
   
 # 创建工程
 ```
-weexpack init one   
+weexpack create one   
 cd one&npm install
 ```
 
