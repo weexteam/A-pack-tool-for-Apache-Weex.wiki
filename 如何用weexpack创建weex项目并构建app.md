@@ -50,7 +50,7 @@ $ sudo gem install cocoapods
 然后，就可以使用 weexpack 创建 weex 工程了：
 
 ```bash
-$ weexpack init appName
+$ weexpack create appName
 ```
 
 weexpack 会自动新建以 appName 命名的目录，并将项目模板拉取到该目录。
@@ -163,7 +163,7 @@ linux/mac下 按照如下方式
 #### 创建工程
 
 ```bash
-$ weexpack init appName
+$ weexpack create appName
 ```
 
 weexpack 会自动新建以 appName 命名的目录，并将项目模板拉取到该目录。
